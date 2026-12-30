@@ -1,0 +1,18 @@
+# HTTP requests for LLM APIs and webpage retrieval
+requests
+
+# Async HTTP client for MCP communication
+httpx
+
+# API key persistence and environment variables
+python-dotenv
+
+# Markdown rendering in Tkinter GUI
+markdown-it-py
+
+# MCP client and server, including FastMCP
+mcp
+
+# Optional: dynamic (JavaScript-rendered) fetching, only when
+# "Fetch dynamic website" is checked. Also run: crawl4ai-setup
+crawl4ai
