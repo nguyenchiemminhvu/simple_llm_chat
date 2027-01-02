@@ -4,7 +4,7 @@
 Example Local MCP Server
 
 Transport: Streamable HTTP
-Host: 127.0.0.1
+Host: 0.0.0.0
 Port: 8000
 Endpoint: /mcp
 
@@ -28,7 +28,7 @@ from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP(
     "Local PC Tools",
-    host="127.0.0.1",
+    host="0.0.0.0",
     port=8000,
     streamable_http_path="/mcp",
 )
